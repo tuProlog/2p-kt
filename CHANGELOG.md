@@ -1,3 +1,19 @@
+## [4.0.6](https://github.com/tuProlog/2p-kt/compare/4.0.5...4.0.6) (2027-01-02)
+
+### Dependency updates
+
+* **deps:** update dependency com.google.devtools.ksp to v2.3.16 ([#1131](https://github.com/tuProlog/2p-kt/issues/1131)) ([787769a](https://github.com/tuProlog/2p-kt/commit/787769a26caf8cfa7fe3f216f6ef48e755ef9462))
+* **deps:** update gradle to v9.9.4 ([#1126](https://github.com/tuProlog/2p-kt/issues/1126)) ([2d14863](https://github.com/tuProlog/2p-kt/commit/2d14863767192f1f8388ba786f74a1c8f0755c67))
+* **deps:** update ktmpp to v6.1.6 ([#1129](https://github.com/tuProlog/2p-kt/issues/1129)) ([c152851](https://github.com/tuProlog/2p-kt/commit/c15285116d437b3bc5af2718a72e38c6ff9a0305))
+* **deps:** update ktmpp to v6.1.9 ([#1132](https://github.com/tuProlog/2p-kt/issues/1132)) ([675eff6](https://github.com/tuProlog/2p-kt/commit/675eff6610423cd3282c899d014120f8bbf49a7c))
+* **deps:** update plugin org.danilopianini.gradle-pre-commit-git-hooks to v2.1.32 ([#1128](https://github.com/tuProlog/2p-kt/issues/1128)) ([7964c3d](https://github.com/tuProlog/2p-kt/commit/7964c3dba878381043e92348b4e422c71e75b5bf))
+
+### Bug Fixes
+
+* **deps:** update dependency com.fifesoft:rsyntaxtextarea to v4.2.0 ([#1140](https://github.com/tuProlog/2p-kt/issues/1140)) ([f1d81fa](https://github.com/tuProlog/2p-kt/commit/f1d81fa854b9ae05c33d3717c658e78a1efc373b))
+* **deps:** update dependency com.fifesoft:rsyntaxtextarea to v4.2.1 ([#1145](https://github.com/tuProlog/2p-kt/issues/1145)) ([4ec6329](https://github.com/tuProlog/2p-kt/commit/4ec6329051cbba1283385a3e8c5506e7bf861453))
+* **deps:** update kotest to v6.3.0 ([#1141](https://github.com/tuProlog/2p-kt/issues/1141)) ([98c9399](https://github.com/tuProlog/2p-kt/commit/98c93994dc801410ef9acca7d3361c457a7348e8))
+
 ## [4.0.5](https://github.com/tuProlog/2p-kt/compare/4.0.4...4.0.5) (2026-11-21)
 
 ### Dependency updates
