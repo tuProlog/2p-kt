@@ -9,7 +9,7 @@ ktMpp = "6.1.9"
 kotest = "6.3.0"
 kover = "0.9.11"
 ksp = "2.3.16"
-okio = "3.18.2"
+okio = "3.19.0"
 kotlinx-benchmark = "0.5.0"
 
 [plugins]
